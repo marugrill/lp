@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>お問い合わせ — KEFUGOTO</title>
+<meta name="description" content="KEFUGOTO（けふごと）へのお問い合わせ。不具合、使い方、料金の質問はこのページから送れます。">
+<link rel="canonical" href="https://kefugoto.marugrill.com/contact">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kefugoto.marugrill.com/contact">
+<meta property="og:title" content="お問い合わせ — KEFUGOTO">
+<meta property="og:description" content="KEFUGOTO（けふごと）へのお問い合わせ。不具合、使い方、料金の質問はこのページから送れます。">
+<meta property="og:image" content="https://kefugoto.marugrill.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:site_name" content="KEFUGOTO">
+<meta property="og:locale" content="ja_JP">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "KEFUGOTO", "item": "https://kefugoto.marugrill.com/"}, {"@type": "ListItem", "position": 2, "name": "お問い合わせ", "item": "https://kefugoto.marugrill.com/contact"}]}</script>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --orange: #036EB7;
+  --dark: #333333;
+  --gray: #6B7078;
+  --bg: #EFEFEF;
+  --white: #fff;
+  --border: #E2E4E5;
+}
+body {
+  font-family: -apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif;
+  color: var(--dark);
+  background: var(--bg);
+  font-size: 15px;
+  font-weight: 400;
+}
+header {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+header a { font-size: 13px; color: var(--orange); text-decoration: none; }
+header .logo { font-size: 18px; font-weight: 700; letter-spacing: 0.05em; }
+.content {
+  max-width: 680px;
+  margin: 40px auto 80px;
+  padding: 0 24px;
+}
+.card {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 40px;
+  border: 1px solid var(--border);
+}
+h1 { font-size: 22px; font-weight: 700; margin-bottom: 6px; }
+.sub { font-size: 14px; color: var(--gray); margin-bottom: 32px; line-height: 1.7; }
+.field { margin-bottom: 20px; }
+label { display: block; font-size: 13px; font-weight: 700; margin-bottom: 6px; }
+.required {
+  display: inline-block;
+  font-size: 10px;
+  background: var(--orange);
+  color: white;
+  padding: 1px 6px;
+  border-radius: 4px;
+  margin-left: 6px;
+  vertical-align: middle;
+}
+input, select, textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--dark);
+  background: var(--white);
+  outline: none;
+  transition: border-color 0.2s;
+}
+input:focus, select:focus, textarea:focus { border-color: var(--orange); }
+textarea { resize: vertical; min-height: 140px; line-height: 1.7; }
+.btn {
+  display: block;
+  width: 100%;
+  padding: 16px;
+  background: var(--orange);
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 28px;
+  font-family: inherit;
+  transition: opacity 0.2s;
+}
+.btn:hover { opacity: 0.88; }
+.btn:disabled { opacity: 0.5; cursor: default; }
+.er { color: #C7000A; font-size: 14px; line-height: 1.7; }
+.note { font-size: 12px; color: var(--gray); margin-top: 16px; text-align: center; line-height: 1.7; }
+footer {
+  text-align: center;
+  padding: 32px 24px;
+  font-size: 12px;
+  color: var(--gray);
+}
+footer a { color: var(--orange); text-decoration: none; }
+@media (max-width: 480px) {
+  .card { padding: 24px 20px; }
+}
+footer a{display:inline-block;padding:13px 0;line-height:18px}
+</style>
+</head>
+<body>
+
+<header>
+  <a href="https://kefugoto.marugrill.com/">← トップへ戻る</a>
+  <span style="color:#ccc">|</span>
+  <span class="logo">KEFUGOTO</span>
+</header>
+
+<div class="content">
+  <div class="card">
+    <h1>お問い合わせ</h1>
+    <p class="sub">ご質問・ご意見・不具合はこちらへ。<br>通常2〜3営業日以内にご返信します。</p>
+
+    <form id="ask" novalidate>
+      <div class="field">
+        <label for="kind">お問い合わせの種類 <span class="required">必須</span></label>
+        <select id="kind" name="kind" required>
+          <option value="" disabled selected>選択してください</option>
+          <option value="bug">うまく動かない</option>
+          <option value="feature">使い方・ほしい機能</option>
+          <option value="billing">料金・購入</option>
+          <option value="privacy">個人情報</option>
+          <option value="delete">アカウントの削除</option>
+          <option value="other">そのほか</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="email">メールアドレス <span class="required">必須</span></label>
+        <input id="email" type="email" name="email" autocomplete="email" maxlength="254" placeholder="example@email.com" required>
+      </div>
+      <div class="field">
+        <label for="body">お問い合わせ内容 <span class="required">必須</span></label>
+        <textarea id="body" name="body" maxlength="3000" minlength="5" placeholder="詳しい内容をご記入ください" required></textarea>
+      </div>
+      <div hidden><input name="url" tabindex="-1" autocomplete="off" aria-hidden="true"></div>
+      <p class="er" role="alert" hidden></p>
+      <button type="submit" class="btn">送信する</button>
+      <noscript><p class="er">送信には JavaScript が必要です。アプリの「設定」→「お問い合わせ」からも送れます。</p></noscript>
+    </form>
+    <script>
+    (() => { const f = document.getElementById('ask'), er = f.querySelector('.er'), b = f.querySelector('button'), t0 = Date.now(), KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImxobW9pd2dka2d1Y2xybGhkcXliIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQwOTkwOTYsImV4cCI6MjA4OTY3NTA5Nn0.-BOTGiN9oBT2HwezyUNpZxSgAVwa51sIAoG8906VMjA';
+      const say = (t) => { er.textContent = t; er.hidden = !t; };
+      f.addEventListener('submit', async (e) => { e.preventDefault(); say(''); const v = Object.fromEntries(new FormData(f));
+        if (!v.kind) return say('種類を選んでください'); if (!f.email.validity.valid) return say('メールアドレスを確かめてください'); if (v.body.trim().length < 5) return say('内容を5文字以上で書いてください');
+        b.disabled = true; b.textContent = '送信中'; let x = {};
+        try { const r = await fetch('https://lhmoiwgdkguclrlhdqyb.supabase.co/functions/v1/contact', { method: 'POST', headers: { 'content-type': 'application/json', apikey: KEY, authorization: 'Bearer ' + KEY }, body: JSON.stringify({ ...v, ms: Date.now() - t0 }) }); x = await r.json(); } catch {}
+        if (x.ok) { location.href = '/thanks'; return; }
+        b.disabled = false; b.textContent = '送信する'; say(x.error === 'many' ? '送信が続いています。1時間ほどあけて、もう一度送ってください' : '送れませんでした。電波を確かめて、もう一度押してください'); }); })();
+    </script>
+
+    <p class="note">送信内容は<a href="https://kefugoto.marugrill.com/privacy">プライバシーポリシー</a>に従って扱います。</p>
+  </div>
+</div>
+
+<footer>
+  <a href="https://kefugoto.marugrill.com/">KEFUGOTO</a>
+  &nbsp;|&nbsp;
+  <a href="https://kefugoto.marugrill.com/privacy" style="color:var(--gray)">プライバシーポリシー</a>
+  <br>
+  © 2026 KEFUGOTO. All rights reserved.
+</footer>
+
+</body>
+</html>

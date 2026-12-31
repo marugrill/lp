@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ゴミの日カレンダーを無料で作成（第2・第4、印刷、スマホに取り込み）｜KEFUGOTO</title>
+<link rel="canonical" href="https://kefugoto.marugrill.com/gomi-calendar">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kefugoto.marugrill.com/gomi-calendar">
+<meta property="og:title" content="ゴミの日カレンダーを無料で作成（第2・第4、印刷、スマホに取り込み）｜KEFUGOTO">
+<meta property="og:description" content="ゴミの種類と曜日を選ぶと、1年分のゴミの日カレンダーができます。第2・第4木曜や隔週、年末年始の休みに対応。印刷と、スマホのカレンダーへの取り込みができます。登録なし・無料。">
+<meta property="og:image" content="https://kefugoto.marugrill.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:site_name" content="KEFUGOTO">
+<meta property="og:locale" content="ja_JP">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "KEFUGOTO", "item": "https://kefugoto.marugrill.com/"}, {"@type": "ListItem", "position": 2, "name": "ゴミの日カレンダーを無料で作成（第2・第4、印刷、スマホに取り込み）", "item": "https://kefugoto.marugrill.com/gomi-calendar"}]}</script>
+<meta name="description" content="ゴミの種類と曜日を選ぶと、1年分のゴミの日カレンダーができます。第2・第4木曜や隔週、年末年始の休みに対応。印刷と、スマホのカレンダーへの取り込みができます。登録なし・無料。">
+<link rel="icon" href="assets/icon.png">
+<meta name="theme-color" content="#EFEFEF">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header><div class="w"><a href="./"><img src="assets/logo-black.png" alt="KEFUGOTO" width="560" height="137"></a><a href="https://apps.apple.com/jp/app/kefugoto/id6761829463">App Storeで入手</a></div></header>
+<main>
+<section class="top"><div class="w">
+  <div class="noprint"><h1>ゴミの日カレンダーを作る</h1>
+  <p style="margin-top:14px">市区町村の収集表を見ながら、曜日を選んでください。無料で、登録はいりません。入れた内容は、このスマホやパソコンの外に送りません。</p>
+  <div id="kinds"></div>
+  <button class="line" id="more" type="button" style="margin-top:8px">種類を足す</button>
+  <h2 style="margin-top:36px;font-size:20px">収集が休みの日</h2>
+  <div id="offs"></div>
+  <button class="line" id="offadd" type="button">休みの日を足す</button>
+  <h2 style="margin-top:36px;font-size:20px">スマホのカレンダーに入れる時の通知</h2>
+  <select id="alarm" aria-label="通知の時刻"><option value="eve">前の日の夜8時</option><option value="day">当日の朝7時</option><option value="">なし</option></select>
+  <div style="display:flex;flex-wrap:wrap;gap:0 16px"><button class="btn" id="ics" type="button">カレンダーに入れるファイルを作る</button><button class="btn" id="print" type="button">印刷する</button></div>
+  <p class="note" id="msg" role="status"></p></div>
+  <div class="months" id="months"></div>
+</div></section>
+<section class="noprint"><div class="w"><h2>スマホのカレンダーへの入れ方</h2>
+  <ol><li>「カレンダーに入れるファイルを作る」を押す</li><li>iPhoneは、できたファイルを開いて「すべてを追加」を押す</li><li>Googleカレンダーは、パソコンで開いて「設定」の「インポート」からファイルを選ぶ</li></ol>
+  <p class="note">毎週や第2・第4の予定は、カレンダーの中でずっと続きます。やめる時は、カレンダーでその予定を消してください。</p>
+</div></section>
+<section class="noprint"><div class="w"><h2>よくある質問</h2><dl>
+  <dt>「第2木曜」と「2週目の木曜」は同じですか？</dt><dd>違うことがあります。第2木曜は、その月の2回目の木曜です。1日が金曜の月は、2週目の木曜が1回目の木曜になります。このカレンダーは「その月の何回目か」で数えます。市区町村の表と違う時は、表の日付に合わせてください。</dd>
+  <dt>隔週の収集も作れますか？</dt><dd>作れます。「隔週」を選んで、次に集める日を入れると、そこから1週おきになります。</dd>
+  <dt>年末年始は自動で外れますか？</dt><dd>外れません。休みの日は市区町村で違うので、表を見て「休みの日」に入れてください。</dd>
+  <dt>市区町村の収集日は入っていますか？</dt><dd>入っていません。古い日付のまま出すと、出す日を間違えるためです。</dd>
+</dl></div></section>
+<section class="noprint"><div class="w"><h2>毎朝の通知で知りたい時は</h2>
+  <p>KEFUGOTO（けふごと）は、ゴミの日を前の日の夜と当日の朝に知らせるiPhoneアプリです。天気と傘、今日の予定も、同じ1つの通知で届きます。ゴミの日の通知は無料です。</p>
+  <a class="btn" href="https://apps.apple.com/jp/app/kefugoto/id6761829463">App Storeで入手（無料）</a></div></section>
+</main>
+<footer><div class="w"><nav><a href="gomi-calendar">ゴミの日カレンダーを作る</a><a href="kasa">傘は降水確率何%から？</a><a href="koushin">免許・車検の更新はいつから？</a><a href="mochimono">曜日ごとの持ち物表を作る</a><a href="mezamashi">雨の日は早めに鳴る目覚まし</a><a href="mimamori">離れて暮らす親の見守り</a><a href="price">料金と無料の範囲</a><a href="terms">利用規約</a><a href="privacy">プライバシーポリシー</a><a href="tokushoho">特定商取引法に基づく表記</a><a href="delete-account">アカウントの削除</a><a href="contact">お問い合わせ</a><a href="press/">広報用の素材</a></nav><p style="margin-top:14px;color:var(--sub)">© 2026 KEFUGOTO</p></div></footer>
+<script type="module" src="assets/gomi-page.js"></script>
+</body>
+</html>

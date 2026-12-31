@@ -1,0 +1,53 @@
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#333;--sub:#6B7078;--line:#E2E4E5;--head:#EFEFEF;--field:#F2F4F4;--blue:#036EB7}
+html{-webkit-text-size-adjust:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif;color:var(--ink);background:#fff;line-height:1.75;font-size:16px;word-break:auto-phrase}
+a{color:var(--blue)}
+img{display:block;max-width:100%;height:auto}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+header{background:var(--head);position:sticky;top:0;z-index:2}
+header .w{display:flex;align-items:center;justify-content:space-between;height:56px}
+header img{width:128px}
+header a{font-weight:700;font-size:14px;text-decoration:none;padding:12px 0}
+h1{font-size:clamp(28px,5.6vw,44px);line-height:1.4;font-weight:700}
+h2{font-size:clamp(22px,3.6vw,30px);line-height:1.45;font-weight:700;margin-bottom:14px}
+section{padding:64px 0;border-top:1px solid var(--line)}
+section.top{border:0;padding:56px 0 64px}
+.two{display:grid;gap:40px;align-items:center}
+.btn{display:inline-block;margin-top:26px;background:var(--blue);color:#fff;font-weight:700;text-decoration:none;border-radius:26px;padding:12px 32px;min-height:52px;line-height:28px}
+.note{font-size:14px;color:var(--sub);margin-top:12px}
+.push{background:var(--field);border-radius:20px;padding:18px;display:flex;gap:14px;max-width:440px;margin:0 auto;width:100%}
+.push img{width:44px;height:44px;border-radius:10px;flex:none}
+.push b{display:block;font-size:17px}
+.push p{line-height:1.8}
+.shot{border:1px solid var(--line);border-radius:28px;width:min(300px,78vw);margin:0 auto}
+table{width:100%;border-collapse:collapse}
+td,th{padding:13px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;font-weight:400}
+th{font-weight:700;width:44%;padding-right:16px}
+.price th{width:52%}.price td{width:24%;text-align:right;padding-left:8px}.price thead td{font-weight:700}
+ol{list-style:none;counter-reset:n}
+ol li{counter-increment:n;padding:15px 0 15px 44px;border-bottom:1px solid var(--line);position:relative}
+ol li::before{content:counter(n);position:absolute;left:4px;top:11px;font-size:24px;font-weight:700;color:var(--blue)}
+dt{font-weight:700;padding-top:20px}dd{padding:4px 0 20px;border-bottom:1px solid var(--line)}
+footer{background:var(--head);padding:36px 0;font-size:14px}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 22px}footer a{color:var(--ink);padding:10px 0}
+@media(min-width:760px){.two{grid-template-columns:1fr 1fr;gap:64px}.two.r>:first-child{order:2}.items{column-gap:48px;display:grid;grid-template-columns:1fr 1fr}section{padding:88px 0}}
+input,select,button{font:inherit;color:inherit}
+input[type=text],input[type=date],select{width:100%;min-height:48px;border:1px solid var(--line);border-radius:8px;background:#fff;padding:0 12px;font-size:16px}
+.kind{padding:20px 0;border-bottom:1px solid var(--line)}
+.kind .row{display:grid;gap:12px;grid-template-columns:1fr 1fr;margin-top:12px}
+.days{display:grid;grid-template-columns:repeat(7,1fr);margin-top:12px}
+.days label{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:52px;font-size:14px;cursor:pointer}
+.days input{width:22px;height:22px;accent-color:var(--blue)}
+.sat{color:#036EB7}.sun{color:#C8102E}
+.line{background:none;border:0;color:var(--blue);font-weight:700;min-height:44px;cursor:pointer;padding:0}
+button.btn{border:0;cursor:pointer}
+.months{display:grid;gap:36px;margin-top:28px}
+.months table{table-layout:fixed}.months caption{font-weight:700;font-size:17px;text-align:left;padding-bottom:8px}
+.months th,.months td{width:auto;padding:4px 2px;border:1px solid var(--line);font-size:12px;line-height:1.35;text-align:left;overflow-wrap:anywhere}
+.months th{text-align:center}.months td{height:64px}.months td b{display:block}
+.crumb{font-size:14px;padding-top:20px}
+.three th{width:34%}.three td{width:33%}.three thead td{font-weight:700}
+@media(min-width:760px){.months{grid-template-columns:1fr 1fr}}
+@media print{header,footer,.noprint{display:none!important}section{padding:0;border:0}.months{display:block;margin:0}.months table{break-inside:avoid;margin-bottom:24px}.months td{height:58px}}
+.months .bring th{width:56px;font-size:20px;vertical-align:middle}.months .bring td{height:64px;font-size:17px;line-height:1.7;padding:8px 12px}.bring span{display:inline-block;margin-right:20px}

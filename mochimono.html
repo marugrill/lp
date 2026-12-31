@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>曜日ごとの持ち物チェック表を無料で作成（印刷・玄関用）｜KEFUGOTO</title>
+<meta name="description" content="月曜は体操服、金曜は上ばき。曜日ごとの持ち物を入れると、玄関に貼れるチェック表になります。登録は要りません。入れた内容はどこにも送りません。">
+<link rel="canonical" href="https://kefugoto.marugrill.com/mochimono">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kefugoto.marugrill.com/mochimono">
+<meta property="og:title" content="曜日ごとの持ち物チェック表を無料で作成（印刷・玄関用）｜KEFUGOTO">
+<meta property="og:description" content="月曜は体操服、金曜は上ばき。曜日ごとの持ち物を入れると、玄関に貼れるチェック表になります。登録は要りません。入れた内容はどこにも送りません。">
+<meta property="og:image" content="https://kefugoto.marugrill.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:site_name" content="KEFUGOTO">
+<meta property="og:locale" content="ja_JP">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "KEFUGOTO", "item": "https://kefugoto.marugrill.com/"}, {"@type": "ListItem", "position": 2, "name": "曜日ごとの持ち物表", "item": "https://kefugoto.marugrill.com/mochimono"}]}</script>
+<link rel="icon" href="assets/icon.png">
+<meta name="theme-color" content="#EFEFEF">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header><div class="w"><a href="./"><img src="assets/logo-black.png" alt="KEFUGOTO" width="560" height="137"></a><a href="https://apps.apple.com/jp/app/kefugoto/id6761829463">App Storeで入手</a></div></header>
+<main>
+<section class="top"><div class="w"><div class="noprint"><h1>曜日ごとの持ち物表を作る</h1>
+  <p style="margin:14px 0 24px">曜日ごとに持ち物を入れると、下に表ができます。そのまま印刷して、玄関に貼れます。</p>
+  <div class="kind"><label for="who"><b>表の名前</b></label><input type="text" id="who" maxlength="20" placeholder="1年生の持ち物" style="margin-top:8px"></div>
+  <div class="kind"><label for="all"><b>毎日</b></label><input type="text" id="all" maxlength="60" placeholder="水筒、ハンカチ" style="margin-top:8px"></div>
+  <div id="days"></div>
+  <p class="note">2つ以上ある時は、「、」で区切ってください。</p>
+  <p><button class="line" id="kid" type="button">小学生の例を入れる</button>　<button class="line" id="job" type="button">仕事の例を入れる</button>　<button class="line" id="clear" type="button">全部消す</button></p></div>
+  <div class="months" style="display:block"><table class="bring"><caption id="cap">持ち物</caption><tbody id="out"></tbody></table></div>
+  <div class="noprint"><button class="btn" id="print" type="button">印刷する</button>
+  <p class="note" id="msg" role="status">入れた内容は、このスマホやパソコンの中だけに残ります。どこにも送りません。</p></div>
+</div></section>
+<section class="noprint"><div class="w"><h2>貼る場所は、最後に手が止まる所</h2>
+  <p>玄関のドアの内側か、靴をはく時に目に入る高さが向いています。子どもの表は、子どもの目の高さに貼ってください。</p>
+  <p style="margin-top:14px">毎日同じ物は「毎日」に入れて、曜日の欄には、その日だけの物を入れます。その日だけの物が目立ち、見落としにくくなります。</p>
+</div></section>
+<section class="noprint"><div class="w"><h2>よくある質問</h2><dl>
+  <dt>スマホだけで印刷できますか？</dt><dd>「印刷する」を押すと、スマホの印刷の画面が開きます。家にプリンターが無い時は、PDFに保存して、コンビニのプリントを使えます。</dd>
+  <dt>次に開いた時も残っていますか？</dt><dd>同じスマホの同じブラウザなら残ります。履歴やサイトのデータを消すと、一緒に消えます。</dd>
+  <dt>隔週の持ち物は入れられますか？</dt><dd>この表は毎週の分だけです。隔週の物は、名前の後に「（隔週）」と書いてください。</dd>
+</dl></div></section>
+<section class="noprint"><div class="w"><h2>表を見るのも忘れる時は</h2>
+  <p>KEFUGOTO（けふごと）は、曜日ごとの持ち物を入れておくと、その日の朝に通知で知らせるiPhoneアプリです。傘がいるか、ゴミの日、今日の予定も同じ通知で届きます。無料です。</p>
+  <a class="btn" href="https://apps.apple.com/jp/app/kefugoto/id6761829463">App Storeで入手（無料）</a></div></section>
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)},W=['月','火','水','木','金','土','日'],KEY='kefugoto-mochimono',ids=['who','all'];
+  W.forEach(function(w,i){var d=document.createElement('div'),l=document.createElement('label'),b=document.createElement('b'),n=document.createElement('input');d.className='kind';l.htmlFor=n.id='d'+i;b.textContent=w+'曜日';if(i>4)b.className=i===5?'sat':'sun';l.appendChild(b);n.type='text';n.maxLength=60;n.style.marginTop='8px';d.appendChild(l);d.appendChild(n);$('days').appendChild(d);ids.push(n.id)});
+  function split(v){return v.split(/[、,，]/).map(function(x){return x.trim()}).filter(Boolean)}
+  function draw(){
+    $('cap').textContent=$('who').value.trim()||'持ち物';var out=$('out'),all=split($('all').value);out.textContent='';
+    W.forEach(function(w,i){var own=split($('d'+i).value),l=own.concat(all.filter(function(x){return own.indexOf(x)<0}));if(i>4&&!own.length)return;
+      var r=document.createElement('tr'),h=document.createElement('th'),c=document.createElement('td');h.scope='row';h.textContent=w;if(i>4)h.className=i===5?'sat':'sun';
+      l.forEach(function(x,k){var s=document.createElement('span');s.textContent='□ '+x;if(k<own.length)s.style.fontWeight='700';c.appendChild(s)});r.appendChild(h);r.appendChild(c);out.appendChild(r)})}
+  function save(){var o={};ids.forEach(function(k){o[k]=$(k).value});try{localStorage.setItem(KEY,JSON.stringify(o))}catch(e){}draw()}
+  function put(o){ids.forEach(function(k){$(k).value=typeof o[k]==='string'?o[k]:''});save()}
+  function ask(o){if(!ids.some(function(k){return $(k).value.trim()})||confirm('今入っている内容は消えます。よいですか？'))put(o)}
+  ids.forEach(function(k){$(k).addEventListener('input',save)});
+  $('kid').addEventListener('click',function(){ask({who:'1年生の持ち物',all:'水筒、ハンカチ',d0:'体操服、上ばき',d1:'図書の本',d2:'絵の具',d3:'体操服',d4:'給食着、上ばきを持ち帰る'})});
+  $('job').addEventListener('click',function(){ask({who:'仕事の持ち物',all:'社員証、スマホの充電器',d0:'名刺',d2:'ジムの着替え',d4:'ノートパソコンを持ち帰る'})});
+  $('clear').addEventListener('click',function(){ask({})});$('print').addEventListener('click',function(){window.print()});
+  var was={};try{was=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){}put(was);
+})();
+</script>
+</main>
+<footer><div class="w"><nav><a href="gomi-calendar">ゴミの日カレンダーを作る</a><a href="kasa">傘は降水確率何%から？</a><a href="koushin">免許・車検の更新はいつから？</a><a href="mochimono">曜日ごとの持ち物表を作る</a><a href="mezamashi">雨の日は早めに鳴る目覚まし</a><a href="mimamori">離れて暮らす親の見守り</a><a href="price">料金と無料の範囲</a><a href="terms">利用規約</a><a href="privacy">プライバシーポリシー</a><a href="tokushoho">特定商取引法に基づく表記</a><a href="delete-account">アカウントの削除</a><a href="contact">お問い合わせ</a><a href="press/">広報用の素材</a></nav><p style="margin-top:14px;color:var(--sub)">© 2026 KEFUGOTO</p></div></footer>
+</body>
+</html>
