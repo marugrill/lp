@@ -7,113 +7,133 @@
 <meta property="og:site_name" content="KEFUGOTO">
 <meta property="og:locale" content="ja_JP">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "KEFUGOTO", "alternateName": ["けふごと", "ケフごと"], "url": "https://kefugoto.marugrill.com/"}, {"@type": "Organization", "name": "KEFUGOTO", "url": "https://kefugoto.marugrill.com/", "logo": "https://kefugoto.marugrill.com/assets/icon.png"}, {"@type": "MobileApplication", "name": "KEFUGOTO", "alternateName": "けふごと", "operatingSystem": "iOS", "applicationCategory": "LifestyleApplication", "url": "https://kefugoto.marugrill.com/", "installUrl": "https://apps.apple.com/jp/app/kefugoto/id6761829463", "inLanguage": "ja", "description": "天気・ゴミの日・予定を、朝の通知1つにまとめるiPhoneアプリ", "offers": [{"@type": "Offer", "name": "無料", "price": "0", "priceCurrency": "JPY"}, {"@type": "Offer", "name": "1か月", "price": "480", "priceCurrency": "JPY"}, {"@type": "Offer", "name": "1年", "price": "3000", "priceCurrency": "JPY"}]}]}</script>
-<meta name="description" content="天気と傘、ゴミの日、今日の予定、着る服、ごはん、引き落とし。何個もアプリを開かなくても、朝の通知1つで全部分かります。登録なし・無料で使えるiPhoneアプリ。">
+<meta name="description" content="天気と傘、ゴミの日、今日の予定、着る服、ごはん、引き落とし。アプリを開かなくても、ホーム画面と朝の通知1つで全部分かります。登録なし・無料で使えるiPhoneアプリ。">
 <link rel="canonical" href="https://kefugoto.marugrill.com/">
 <link rel="icon" href="assets/icon.png">
-<meta name="theme-color" content="#EFEFEF">
+<meta name="theme-color" content="#036EB7">
 <meta name="apple-itunes-app" content="app-id=6761829463">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kefugoto.marugrill.com/">
-<meta property="og:title" content="今日の全部が、朝の通知1つで分かる｜KEFUGOTO">
-<meta property="og:description" content="傘・ゴミの日・予定・服・ごはん・引き落とし。朝の通知1つにまとまります。">
+<meta property="og:title" content="アプリは、開かない。今日が全部わかる｜KEFUGOTO">
+<meta property="og:description" content="傘・ゴミの日・予定・服・ごはん。ホーム画面と朝の通知1つで分かります。">
 <meta property="og:image" content="https://kefugoto.marugrill.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-:root{--ink:#333;--sub:#6B7078;--line:#E2E4E5;--head:#EFEFEF;--field:#F2F4F4;--blue:#036EB7;--red:#C30D23;--orange:#D9480F;--yellow:#F7B52C;--lime:#8DC21F;--green:#006934;--violet:#6B65AB;--purple:#712C85;--gray:#6B7078}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+:root{--ink:#1D1D1F;--sub:#5F656D;--line:#DDE1E5;--gray:#EEF1F4;--blue:#036EB7}
+html{-webkit-text-size-adjust:100%}
 body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif;color:var(--ink);background:#fff;line-height:1.75;font-size:16px;word-break:auto-phrase}
 a{color:var(--blue)}img{display:block;max-width:100%;height:auto}
-.w{max-width:1080px;margin:0 auto;padding:0 20px}
-header{background:rgba(239,239,239,.94);position:sticky;top:0;z-index:2}
-header .w{display:flex;align-items:center;justify-content:space-between;height:56px}
-header img{width:128px}
-header a{font-weight:700;font-size:13px;text-decoration:none;color:#fff;background:var(--ink);border-radius:20px;padding:9px 18px;line-height:20px}
-h1{font-size:clamp(32px,6vw,56px);line-height:1.3;font-weight:800;letter-spacing:-.01em}
-h2{font-size:clamp(26px,4.4vw,42px);line-height:1.35;font-weight:800;margin-bottom:16px}
-h2.c{text-align:center;margin-bottom:34px}
-section{padding:72px 0}
-.btn{display:inline-block;margin-top:26px;background:var(--blue);color:#fff;font-weight:700;text-decoration:none;border-radius:28px;padding:14px 36px;line-height:28px;transition:opacity .15s}.btn:active,header a:active{opacity:.6}
-.note{font-size:14px;color:var(--sub);margin-top:12px}
-.phone{border:9px solid #1D1D1F;border-radius:46px;width:min(290px,74vw);margin:0 auto;box-shadow:0 18px 44px rgba(0,0,0,.18);background:#1D1D1F}
-.phone img{border-radius:37px}
-.top{background:var(--head);padding:44px 0 0;overflow:hidden}
-.top .w{display:grid;gap:40px;align-items:center}
-.stage{position:relative;height:500px}.stage .phone{position:absolute;left:0;right:0;top:0}
-.push{position:absolute;left:50%;transform:translateX(-50%);bottom:28px;width:min(360px,92vw);background:rgba(255,255,255,.97);border-radius:22px;padding:15px;display:flex;gap:12px;box-shadow:0 12px 34px rgba(0,0,0,.24);font-size:14px;line-height:1.65}
-.push img{width:40px;height:40px;border-radius:9px;flex:none}.push b{display:block;font-size:15px}
-.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:26px 8px;text-align:center}
-.tiles b{display:block;font-size:14px;line-height:1.4;margin-top:9px}.tiles span{display:block;font-size:12px;line-height:1.5;color:var(--sub)}
-.o{width:64px;height:64px;border-radius:50%;background:var(--c);display:block;margin:0 auto;position:relative;flex:none}
-.o::before{content:"";position:absolute;inset:17px;background:var(--f,#fff);-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat}
-.band{background:var(--c);color:var(--f,#fff);padding:60px 0 0;overflow:hidden}
-.band .w{display:grid;gap:34px}.band p{font-size:19px;font-weight:700;line-height:1.75}.band p+p{margin-top:12px}.band a{color:inherit}
-.band .cut{height:440px}
-.cards{display:grid;gap:14px}
-.card{background:var(--field);border-radius:16px;padding:22px;display:flex;gap:18px;align-items:center}.card .o{margin:0}.card b{display:block;font-size:18px;line-height:1.5}.card p{font-size:15px;line-height:1.65;color:#50555c}
-.steps{display:grid;gap:14px;counter-reset:n;list-style:none}
-.steps li{counter-increment:n;background:var(--field);border-radius:16px;padding:24px;text-align:center;font-weight:700}
-.steps li::before{content:counter(n);display:block;font-size:44px;line-height:1.2;font-weight:800;color:var(--blue)}
-.steps span{display:block;font-weight:400;font-size:14px;color:var(--sub)}
-.plans{display:grid;gap:16px}
-.plan{border:2px solid var(--line);border-radius:18px;padding:28px 24px}.plan.on{border-color:var(--blue)}
-.plan h3{font-size:18px}.plan .yen{font-size:38px;font-weight:800;line-height:1.35}.plan .yen small{font-size:15px;font-weight:700}
-.plan ul{list-style:none;margin-top:14px}.plan li{padding:9px 0 9px 30px;position:relative;border-top:1px solid var(--line);font-size:15px}
-.plan li::before{content:"";position:absolute;left:0;top:12px;width:20px;height:20px;background:var(--blue);-webkit-mask:url(assets/i/checkmark-circle.png) center/contain no-repeat;mask:url(assets/i/checkmark-circle.png) center/contain no-repeat}
+.w{max-width:1160px;margin:0 auto;padding:0 22px}
+header{position:absolute;left:0;right:0;top:0;z-index:3}
+header .w{display:flex;align-items:center;justify-content:space-between;height:72px}
+header img{width:132px;filter:brightness(0) invert(1)}
+header a{font-weight:700;font-size:14px;text-decoration:none;color:var(--blue);background:#fff;border-radius:22px;padding:10px 20px;line-height:24px}
+h1,h2,.t{font-weight:900;letter-spacing:-.045em;line-height:1.14}
+h1{font-size:clamp(58px,12.2vw,176px)}
+h2{font-size:clamp(40px,7.2vw,96px)}
+h2+p{font-weight:700;font-size:clamp(16px,1.7vw,20px);margin-top:18px}
+section{padding:96px 0}
+.btn{display:inline-block;background:#fff;color:var(--blue);font-weight:700;text-decoration:none;border-radius:30px;padding:16px 34px;line-height:28px}.btn:active,header a:active{opacity:.6}
+.phone{background:#0c0c0e;border-radius:15.5% / 7.2%;padding:2.2%;box-shadow:0 0 0 2px #55565c,0 34px 70px rgba(0,0,0,.3)}
+.phone img{width:100%;border-radius:13.5% / 6.2%}
+/* 先頭 */
+.top{background:var(--blue);color:#fff;padding:112px 0 0;overflow:hidden;position:relative}
+.top .w{position:relative}
+.top p{font-weight:700;font-size:clamp(17px,1.9vw,22px);margin:22px 0 26px}
+.top .phone{width:min(330px,78vw);margin:52px auto -210px;transform:rotate(7deg)}
+/* 1日 */
+.day{padding:0;background:var(--gray)}
+.day .w{position:relative}
+.hold{position:sticky;top:0;height:100vh;height:100svh;display:flex;justify-content:center;align-items:flex-start;padding-top:24px;z-index:0}
+.hold .phone{width:min(252px,calc(56svh*.46));display:grid}.hold .phone img{grid-area:1/1}
+.hold .phone img{transition:opacity .35s}.hold .phone img+img{opacity:0}
+.hold[data-n="0"] img:nth-child(1),.hold[data-n="1"] img:nth-child(2),.hold[data-n="2"] img:nth-child(3),.hold[data-n="3"] img:nth-child(4){opacity:1!important}
+.steps{position:relative;z-index:1;margin-top:-100vh;margin-top:-100svh}
+.step{height:100vh;height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:5svh}
+.step .in{background:var(--gray);padding:16px 0 0;box-shadow:0 -14px 18px var(--gray)}
+.step .t{color:var(--blue);font-size:clamp(54px,9vw,132px);line-height:1;font-variant-numeric:tabular-nums}
+.step b{display:block;font-size:clamp(23px,2.7vw,36px);line-height:1.35;letter-spacing:-.02em;margin-top:8px}.step p{color:var(--sub);margin-top:6px}
+/* いらない物 */
+.off ul{list-style:none;margin-top:44px;display:flex;flex-wrap:wrap;gap:2px 54px}
+.off li{font-weight:900;letter-spacing:-.04em;font-size:clamp(32px,6.4vw,84px);line-height:1.36;color:#A3AAB2;position:relative;white-space:nowrap}
+.off li::after{content:"";position:absolute;left:-6px;right:-6px;top:51%;height:.09em;background:var(--blue);transform:rotate(-1.5deg)}
+/* 覚える */
+.know{background:var(--gray)}
+.grid{display:grid;gap:14px;grid-template-columns:1fr 1fr;margin-top:44px}
+.g{border-radius:26px;overflow:hidden;background:#fff;position:relative;min-height:220px;padding:24px}
+.g.a{grid-column:1/-1}.g.k{grid-column:1/-1;background:var(--blue);color:#fff}
+.g h3{font-size:clamp(17px,1.9vw,24px);line-height:1.4;font-weight:800;letter-spacing:-.02em}
+.g .n{font-size:clamp(76px,13vw,190px);line-height:1;font-weight:900;letter-spacing:-.06em}.g .n small{font-size:.24em;letter-spacing:0;margin-left:.1em}
+.g.p{padding:0;background-size:cover;background-position:center;min-height:260px}
+.g.p h3{position:absolute;left:0;right:0;bottom:0;padding:60px 18px 16px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.62))}
+.bar{display:grid;grid-template-columns:5.2em 1fr 3em;gap:10px;align-items:center;font-size:14px;font-weight:700;margin-top:11px}.bar i{display:block;height:20px;border-radius:5px;background:var(--c);width:var(--v);border:1px solid rgba(0,0,0,.08)}.bar em{font-style:normal;text-align:right}
+.know .note{max-width:760px}
+.note{font-size:14px;color:var(--sub);margin-top:22px}
+/* 全部 */
+.all{background:var(--blue);color:#fff}
+.icons{display:grid;grid-template-columns:repeat(3,1fr);gap:26px 8px;margin-top:48px;text-align:center;font-weight:700;font-size:14px;line-height:1.4}
+.icons i{display:block;width:68px;height:68px;border-radius:50%;background:#fff;margin:0 auto 10px;position:relative}
+.icons i::before{content:"";position:absolute;inset:18px;background:var(--blue);-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat}
+/* 料金ほか */
+.plans{display:grid;gap:14px;margin-top:44px}
+.plan{background:var(--gray);border-radius:26px;padding:30px 26px}.plan h3{font-size:18px}.plan .yen{font-size:clamp(50px,7vw,84px);font-weight:900;letter-spacing:-.05em;line-height:1.2}.plan .yen small{font-size:16px;letter-spacing:0}
+.plan ul{list-style:none;margin-top:16px}.plan li{padding:10px 0;border-top:1px solid #CFD5DB;font-size:15px}
+.faq{padding-top:0}.faq h2{font-size:clamp(32px,4.6vw,56px);margin-bottom:22px}
 details{border-bottom:1px solid var(--line)}summary{font-weight:700;padding:18px 34px 18px 0;cursor:pointer;list-style:none;position:relative}summary::-webkit-details-marker{display:none}
 summary::after{content:"+";position:absolute;right:6px;top:11px;font-size:24px;font-weight:400;color:var(--sub)}details[open] summary::after{content:"−"}details p{padding:0 0 20px}
-.last{background:var(--blue);color:#fff;text-align:center}.last .btn{background:#fff;color:var(--blue)}
-footer{background:var(--head);padding:36px 0;font-size:14px}
+.last{background:var(--blue);color:#fff}.last .btn{margin-top:34px}
+footer{background:var(--gray);padding:36px 0;font-size:14px}
 footer nav{display:flex;flex-wrap:wrap;gap:4px 22px}footer a{color:var(--ink);padding:10px 0}
-@media(min-width:760px){section{padding:104px 0}.top{padding:56px 0 0}.top .w{grid-template-columns:1.1fr .9fr}.stage{height:600px}.tiles{grid-template-columns:repeat(5,1fr);gap:38px 10px}.o{width:76px;height:76px}.o::before{inset:20px}.band{padding:0}.band .w{grid-template-columns:1fr 1fr;align-items:center;gap:60px}.band .cut{height:560px;padding-top:64px}.band.r .cut{order:-1}.cards{grid-template-columns:1fr 1fr}.steps{grid-template-columns:repeat(3,1fr)}.plans{grid-template-columns:1fr 1fr}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(min-width:820px){section{padding:150px 0}
+.top{padding:0;min-height:min(100vh,860px);display:flex;align-items:center}.top .w{width:100%}.top .phone{position:absolute;right:30px;top:50%;width:390px;margin:-330px 0 0}
+.hold{align-items:center;padding:0}.hold .phone{width:min(360px,calc(84vh*.46))}
+.step{display:grid;grid-template-columns:1fr min(400px,calc(84vh*.46 + 40px)) 1fr;align-items:center;padding:0}.step .in{display:contents}.step .t{text-align:right;padding-right:26px}.step .x{grid-column:3;padding-left:26px}
+.grid{grid-template-columns:repeat(4,1fr);grid-auto-rows:290px}.g{padding:32px}.g.a{grid-column:span 2;grid-row:span 2}.g.l{grid-column:span 2}.g.p{min-height:0}.bar{font-size:15px;margin-top:9px}
+.icons{grid-template-columns:repeat(6,1fr);gap:44px 10px;font-size:16px}.icons i{width:92px;height:92px}.icons i::before{inset:25px}
+.plans{grid-template-columns:1fr 1fr}.plan{padding:44px}}
+@media(prefers-reduced-motion:reduce){.hold .phone img{transition:none}}
 </style>
 </head>
 <body>
 <header><div class="w"><img src="assets/logo-black.png" alt="KEFUGOTO" width="560" height="137"><a href="https://apps.apple.com/jp/app/kefugoto/id6761829463">無料で入手</a></div></header>
 <main>
-<section class="top"><div class="w">
-  <div><h1>今日の全部が、<br>朝の通知1つで<br>分かる</h1>
-    <p style="margin-top:18px">KEFUGOTO（けふごと）は、天気・ゴミの日・予定を朝の通知1つにまとめるiPhoneアプリです。</p>
-    <a class="btn" href="https://apps.apple.com/jp/app/kefugoto/id6761829463">App Storeで入手（無料）</a><p class="note">会員登録なしで使えます。iPhone用です。</p></div>
-  <div class="stage"><div class="phone"><img src="assets/shot-home.jpg" alt="今日の服と天気、ゴミの日や予定が丸い絵で並ぶ画面" width="600" height="1304"></div>
-    <div class="push"><img src="assets/icon.png" alt="" width="256" height="256"><p><b>傘が必要・燃えるゴミの日</b>昼すぎから雨 70%　<span style="white-space:nowrap">18℃ / 11℃</span><br>10:00 歯医者<br>明日　カードの引き落とし</p></div></div>
-</div></section>
+<section class="top"><div class="w"><h1>アプリは、<br>開かない。</h1><p>ホーム画面と朝の通知1つで、<br>今日が全部わかる。</p><a class="btn" href="https://apps.apple.com/jp/app/kefugoto/id6761829463">App Storeで入手（無料）</a>
+<div class="phone"><img src="assets/shot-widget.jpg" alt="ホーム画面に、天気・ゴミの日・予定・服・ごはんが並ぶウィジェット" width="600" height="1304"></div></div></section>
 
-<section><div class="w"><h2 class="c">朝に届く物を、選べる</h2><div class="tiles"><div><i class="o" style="--c:var(--blue);--i:url(assets/i/umbrella.png)"></i><b>天気と傘</b><span>昼すぎから雨</span></div><div><i class="o" style="--c:var(--orange);--i:url(assets/i/trash.png)"></i><b>ゴミの日</b><span>8:00まで</span></div><div><i class="o" style="--c:var(--blue);--i:url(assets/i/calendar.png)"></i><b>予定</b><span>10:00 歯医者</span></div><div><i class="o" style="--c:var(--ink);--i:url(assets/i/shirt.png)"></i><b>服</b><span>気温に合わせて</span></div><div><i class="o" style="--c:var(--ink);--i:url(assets/i/restaurant.png)"></i><b>ごはん</b><span>昨日と違う物</span></div><div><i class="o" style="--c:var(--lime);--i:url(assets/i/bag-handle.png);--f:#333"></i><b>持ち物</b><span>体操服・水筒</span></div><div><i class="o" style="--c:var(--blue);--i:url(assets/i/school.png)"></i><b>時間割と給食</b><span>カレーライス</span></div><div><i class="o" style="--c:var(--green);--i:url(assets/i/sunny.png)"></i><b>洗濯</b><span>外か部屋か</span></div><div><i class="o" style="--c:var(--purple);--i:url(assets/i/cube.png)"></i><b>届く物</b><span>14〜16時</span></div><div><i class="o" style="--c:var(--green);--i:url(assets/i/home.png)"></i><b>家事の当番</b><span>皿洗い</span></div><div><i class="o" style="--c:var(--yellow);--i:url(assets/i/card.png);--f:#333"></i><b>引き落とし</b><span>明日</span></div><div><i class="o" style="--c:var(--violet);--i:url(assets/i/document-text.png)"></i><b>期限</b><span>免許の更新</span></div><div><i class="o" style="--c:var(--red);--i:url(assets/i/gift.png)"></i><b>誕生日</b><span>あと7日</span></div><div><i class="o" style="--c:var(--green);--i:url(assets/i/cart.png)"></i><b>日用品</b><span>そろそろ切れる</span></div><div><i class="o" style="--c:var(--violet);--i:url(assets/i/thermometer.png)"></i><b>気温差</b><span>昨日より5℃低い</span></div><div><i class="o" style="--c:var(--red);--i:url(assets/i/warning.png)"></i><b>警報</b><span>レベル3 大雨</span></div><div><i class="o" style="--c:var(--orange);--i:url(assets/i/flame.png)"></i><b>熱中症</b><span>警戒アラート</span></div><div><i class="o" style="--c:var(--green);--i:url(assets/i/time.png)"></i><b>家を出る時刻</b><span>8:20に出る</span></div><div><i class="o" style="--c:var(--red);--i:url(assets/i/flag.png)"></i><b>祝日</b><span>明日から3連休</span></div><div><i class="o" style="--c:var(--yellow);--i:url(assets/i/wallet.png);--f:#333"></i><b>今月の残り</b><span>12,400円</span></div></div><p class="note" style="text-align:center;margin-top:34px">関係のない日は、その行は出ません。順番も変えられます。</p></div></section>
-
-<section class="band" style="--c:var(--orange)"><div class="w"><div><h2>「第2・第4木曜」の<br>ゴミの日も入る</h2><p>収集カレンダーを撮ると、AIが曜日と日付を読みます。</p><p>前の日の夜8時にも届きます。</p><p><a href="gomi-calendar">ゴミの日カレンダーを作って印刷する</a></p></div><div class="cut"><div class="phone"><img src="assets/shot-trash.jpg" alt="燃えるゴミや資源ゴミの曜日を並べた、ゴミの日の画面" width="600" height="1304" loading=lazy></div></div></div></section>
-<section class="band r" style="--c:var(--ink)"><div class="w"><div><h2>持っている服から、<br>今日の服が決まる</h2><p>手持ちの服を撮っておくと、気温と雨に合う組み合わせが届きます。</p><p>ごはんは、最近食べた物と重ならない1品が届きます。</p></div><div class="cut"><div class="phone"><img src="assets/shot-wear.jpg" alt="手持ちの服から今日の組み合わせを出した画面" width="600" height="1304" loading=lazy></div></div></div></section>
-<section class="band" style="--c:var(--head);--f:#333"><div class="w"><div><h2>開かなくても、<br>ホーム画面で見える</h2><p>通知と同じ内容が、ウィジェットにも出ます。</p></div><div class="cut"><div class="phone"><img src="assets/shot-widget.jpg" alt="今日の天気とゴミの日と予定が並ぶ、ホーム画面のウィジェット" width="600" height="1304" loading=lazy></div></div></div></section>
-<section class="band r" style="--c:var(--green)"><div class="w"><div><h2>時間割も給食も、<br>撮れば朝に届く</h2><p>学校の紙を撮ると、AIが時間割と献立を読みます。</p></div><div class="cut"><div class="phone"><img src="assets/shot-school.jpg" alt="色分けした時間割と、3日分の給食を並べた画面" width="600" height="1304" loading=lazy></div></div></div></section>
-<section class="band" style="--c:var(--head);--f:#333"><div class="w"><div><h2>引き落としも免許も、<br>1回入れるだけ</h2><p>家賃、サブスク、車検、パスポート、誕生日。近づいた時に、朝の通知へ出ます。</p></div><div class="cut"><div class="phone"><img src="assets/shot-dates.jpg" alt="1か月のカレンダーと、今日と明日の予定を並べた画面" width="600" height="1304" loading=lazy></div></div></div></section>
-<section class="band r" style="--c:var(--yellow);--f:#333"><div class="w"><div><h2>レシートを撮れば、<br>使ったお金が分かる</h2><p>何に使ったかを円グラフで見られます。銀行の口座とはつなぎません。</p></div><div class="cut"><div class="phone"><img src="assets/shot-money.jpg" alt="使った金額を円グラフで分けた、お金の画面" width="600" height="1304" loading=lazy></div></div></div></section>
-<section class="band" style="--c:var(--violet)"><div class="w"><div><h2>離れた親が、<br>今日開いたか分かる</h2><p>親がアプリを開くか、歩くかすると伝わります。今日まだの時は、家族に通知します。</p><p>ゴミの日も買い物メモも、家族5人まで一緒に使えます。（有料プラン）</p></div><div class="cut"><div class="phone"><img src="assets/shot-family.jpg" alt="家族のメンバーと、家族に届ける物を選ぶ画面" width="600" height="1304" loading=lazy></div></div></div></section>
-
-<section><div class="w"><h2 class="c">入れるのも、終わらせるのも一瞬</h2><div class="cards">
-<div class="card"><i class="o" style="--c:var(--blue);--i:url(assets/i/share-social.png)"></i><div><b>共有ボタンで渡す</b><p>LINEの連絡、メール、プリント、PDFから、日付と持ち物をAIが読みます。入れる前に必ず確かめられます。</p></div></div>
-<div class="card"><i class="o" style="--c:var(--green);--i:url(assets/i/create.png)"></i><div><b>書くだけ</b><p>「木曜に体操服」「毎月27日 家賃 80,000円」で入ります。</p></div></div>
-<div class="card"><i class="o" style="--c:var(--orange);--i:url(assets/i/checkmark-circle.png)"></i><div><b>押すだけ</b><p>通知の「ゴミを出した」で終わり。アプリは開きません。</p></div></div>
-<div class="card"><i class="o" style="--c:var(--red);--i:url(assets/i/notifications.png)"></i><div><b>出し忘れの時だけ</b><p>まだ押していない日だけ、出す時刻の30分前にもう1回。初めは切ってあります。</p></div></div>
+<section class="day"><div class="w"><div class="hold" data-n="0"><div class="phone"><img src="assets/shot-notify.jpg" alt="ロック画面に届いた朝の通知" width="600" height="1304"><img src="assets/shot-widget.jpg" alt="ホーム画面のウィジェット" width="600" height="1304"><img src="assets/shot-album.jpg" alt="写真から見つけた食べ物と服の一覧" width="600" height="1304"><img src="assets/shot-meal.jpg" alt="今日のごはんの提案" width="600" height="1304"></div></div>
+<div class="steps">
+<div class="step"><div class="in"><div class="t">7:00</div><div class="x"><b>通知が1つ。</b><p>傘も、ゴミの日も、予定も、着る服も、この中です。</p></div></div></div>
+<div class="step"><div class="in"><div class="t">8:00</div><div class="x"><b>ゴミを出したら、丸を押すだけ。</b><p>ホーム画面のまま終わります。</p></div></div></div>
+<div class="step"><div class="in"><div class="t">12:30</div><div class="x"><b>撮ったラーメンが、記録になる。</b><p>食べた物も服も、スマホの写真からまとめて入ります。</p></div></div></div>
+<div class="step"><div class="in"><div class="t">19:00</div><div class="x"><b>麺が続いたから、2年ぶりのハンバーグ。</b><p>朝の通知で、もう決まっています。</p></div></div></div>
 </div></div></section>
 
-<section style="padding-top:0"><div class="w"><h2 class="c">ほかのアプリも、これ1つに</h2><div class="cards">
-<div class="card"><i class="o" style="--c:var(--violet);--i:url(assets/i/alarm.png)"></i><div><b>目覚まし</b><p>雨の日と早い予定の日は、早めにも鳴ります。（iOS 26以上）</p></div></div>
-<div class="card"><i class="o" style="--c:var(--blue);--i:url(assets/i/barcode.png)"></i><div><b>会員証・診察券</b><p>バーコードをまとめて、スマホで出せます。</p></div></div>
-<div class="card"><i class="o" style="--c:var(--green);--i:url(assets/i/cart.png)"></i><div><b>日用品と買い物メモ</b><p>洗剤などが切れそうな頃に、買い物メモへ入ります。</p></div></div>
-<div class="card"><i class="o" style="--c:var(--purple);--i:url(assets/i/pricetag.png)"></i><div><b>服を売る</b><p>AIが商品名と説明を書きます。</p></div></div>
-</div></div></section>
+<section class="off"><div class="w"><h2>もう、<br>見なくていい。</h2><ul><li>天気アプリ</li><li>カレンダー</li><li>ゴミの収集表</li><li>献立アプリ</li><li>宅配のメール</li><li>買い物メモ</li></ul></div></section>
 
-<section style="padding-top:0"><div class="w"><h2 class="c">始め方</h2><ol class="steps"><li>郵便番号を入れる<span>天気の地域が決まります</span></li><li>届く時刻を決める<span>通知を許可します</span></li><li>ゴミの日を入れる<span>後からでも足せます</span></li></ol></div></section>
+<section class="know"><div class="w"><h2>あなたのくせを、<br>覚えていく。</h2><p>偏りも、着ていない服も、見つけて朝に提案します。</p>
+<div class="grid">
+<div class="g a p" style="background-image:url(assets/outfit.jpg)"><h3>18℃で雨。今日はジャケットとニット</h3></div>
+<div class="g k l"><h3>この2週間で、麺が</h3><div class="n">5<small>回</small></div></div>
+<div class="g p" style="background-image:url(assets/knit.jpg)"><h3>一番着た服</h3></div>
+<div class="g p" style="background-image:url(assets/dress.jpg)"><h3>30日着ていない</h3></div>
+<div class="g a l" style="grid-row:auto"><h3>30日で着た色</h3><div class="bar" style="--c:#E0D0B2;--v:71%">ベージュ<i></i><em>71%</em></div><div class="bar" style="--c:#3D7DDB;--v:57%">青<i></i><em>57%</em></div><div class="bar" style="--c:#B4B4B4;--v:29%">グレー<i></i><em>29%</em></div><div class="bar" style="--c:#24344F;--v:29%">紺<i></i><em>29%</em></div></div>
+<div class="g a p l" style="grid-row:auto;background-image:url(assets/ramen.jpg)"><h3>写真を探すのは、スマホの中だけ</h3></div>
+</div><p class="note">取り込む写真だけを、見つけた顔を塗りつぶしてからAIに送ります。送る前に1枚ずつ外せます。画面と数字は見本です。</p></div></section>
 
-<section id="price" style="padding-top:0"><div class="w"><h2 class="c">料金</h2><div class="plans">
+<section class="all"><div class="w"><h2>これも全部、<br>入ってる。</h2><p>いる物だけ、選べます。関係のない日は出ません。</p><div class="icons"><div><i style="--i:url(assets/i/umbrella.png)"></i>天気と傘</div><div><i style="--i:url(assets/i/trash.png)"></i>ゴミの日</div><div><i style="--i:url(assets/i/calendar.png)"></i>予定</div><div><i style="--i:url(assets/i/shirt.png)"></i>服</div><div><i style="--i:url(assets/i/restaurant.png)"></i>ごはん</div><div><i style="--i:url(assets/i/bag-handle.png)"></i>持ち物</div><div><i style="--i:url(assets/i/sunny.png)"></i>洗濯</div><div><i style="--i:url(assets/i/cube.png)"></i>届く物</div><div><i style="--i:url(assets/i/home.png)"></i>家事</div><div><i style="--i:url(assets/i/card.png)"></i>引き落とし</div><div><i style="--i:url(assets/i/document-text.png)"></i>免許の期限</div><div><i style="--i:url(assets/i/gift.png)"></i>誕生日</div><div><i style="--i:url(assets/i/cart.png)"></i>日用品</div><div><i style="--i:url(assets/i/alarm.png)"></i>目覚まし</div><div><i style="--i:url(assets/i/barcode.png)"></i>会員証</div><div><i style="--i:url(assets/i/warning.png)"></i>警報</div><div><i style="--i:url(assets/i/flame.png)"></i>熱中症</div><div><i style="--i:url(assets/i/time.png)"></i>家を出る時刻</div></div></div></section>
+
+<section id="price"><div class="w"><h2>朝の通知は、<br>全部無料。</h2><div class="plans">
 <div class="plan"><h3>無料</h3><p class="yen">0円</p><ul><li>朝の通知の全部の項目</li><li>ゴミと持ち物の、前の日の通知</li><li>家を出る前の急な雨</li><li>ウィジェット</li><li>目覚まし（iOS 26以上）・会員証・日用品</li><li>写真の読み取り・AIの選び直し　1日5回</li></ul></div>
-<div class="plan on"><h3>有料プラン</h3><p class="yen">480円<small> / 月</small></p><p><b>1年 3,000円</b>（最初の7日間無料）</p><ul><li>家族と共有。1人の料金で5人まで</li><li>離れた親の見守り</li><li>夜に、明日の全部を届ける</li><li>帰りの傘。夜に雨が降りそうな日だけ</li><li>離れた家族の地域の警報　3か所</li><li>写真の読み取り・AIの選び直し　1日30回</li></ul></div></div>
+<div class="plan"><h3>有料プラン</h3><p class="yen">480円<small> / 月</small></p><p><b>1年 3,000円</b>（最初の7日間無料）</p><ul><li>家族と共有。1人の料金で5人まで</li><li>離れた親の見守り</li><li>夜に、明日の全部を届ける</li><li>帰りの傘。夜に雨が降りそうな日だけ</li><li>離れた家族の地域の警報　3か所</li><li>写真の読み取り・AIの選び直し　1日30回</li></ul></div></div>
 <p class="note">終わりの24時間前までに解約しないと、同じ料金で自動で続きます。解約はiPhoneの「設定」の「サブスクリプション」からできます。<a href="price">くわしい料金</a></p></div></section>
 
-<section style="padding-top:0"><div class="w"><h2 class="c">よくある質問</h2><details><summary>無料で何ができますか？</summary><p>朝の通知の全部の項目、ゴミと持ち物の前の日の通知、ウィジェット、目覚まし、会員証が無料です。くわしくは<a href="price">料金と無料の範囲</a>へ。</p></details><details><summary>どの市区町村でも使えますか？</summary><p>使えます。ゴミの日は、市区町村の収集表を見て自分で入れるか、表を撮って読み取ります。</p></details><details><summary>会員登録は必要ですか？</summary><p>いりません。機種を変えても記録を残したい時だけ、アカウントを作ります。</p></details><details><summary>位置情報は使いますか？</summary><p>使いません。郵便番号で地域を決めます。</p></details><details><summary>カレンダーの予定は、外に送られますか？</summary><p>送りません。スマホの中で読んで、スマホの中で通知に足します。</p></details><details><summary>AIには何を送りますか？</summary><p>選んだ・渡した写真と書類と文、登録した服の写真と名前、食事と支出の記録、アレルギーと好み、天気です。最初に許可を聞きます。送らなくても、天気・ゴミ・予定の通知は届きます。</p></details><details><summary>天気はどこの情報ですか？</summary><p>天気と警報は気象庁、熱中症の情報は環境省熱中症予防情報サイトのデータです。災害の時は、気象庁や自治体の発表を確認してください。通知は遅れたり、届かなかったりすることがあります。</p></details><details><summary>Androidでも使えますか？</summary><p>準備中です。</p></details></div></section>
-<section class="last"><div class="w"><h2>明日の朝から、通知1つ</h2><a class="btn" href="https://apps.apple.com/jp/app/kefugoto/id6761829463">App Storeで入手（無料）</a></div></section>
+<section class="faq"><div class="w"><h2>よくある質問</h2><details><summary>無料で何ができますか？</summary><p>朝の通知の全部の項目、ゴミと持ち物の前の日の通知、ウィジェット、目覚まし、会員証が無料です。くわしくは<a href="price">料金と無料の範囲</a>へ。</p></details><details><summary>どの市区町村でも使えますか？</summary><p>使えます。ゴミの日は、市区町村の収集表を見て自分で入れるか、表を撮って読み取ります。</p></details><details><summary>会員登録は必要ですか？</summary><p>いりません。機種を変えても記録を残したい時だけ、アカウントを作ります。</p></details><details><summary>位置情報は使いますか？</summary><p>使いません。郵便番号で地域を決めます。</p></details><details><summary>カレンダーの予定は、外に送られますか？</summary><p>送りません。スマホの中で読んで、スマホの中で通知に足します。</p></details><details><summary>AIには何を送りますか？</summary><p>選んだ・渡した写真と書類と文、登録した服の写真と名前、食事と支出の記録、アレルギーと好み、天気です。最初に許可を聞きます。送らなくても、天気・ゴミ・予定の通知は届きます。</p></details><details><summary>スマホの写真は、全部見られますか？</summary><p>食べ物と服を探すのはスマホの中だけです。AIに送るのは、あなたが取り込むと決めた写真だけで、見つけた顔は塗りつぶします。</p></details><details><summary>天気はどこの情報ですか？</summary><p>天気と警報は気象庁、熱中症の情報は環境省熱中症予防情報サイトのデータです。災害の時は、気象庁や自治体の発表を確認してください。通知は遅れたり、届かなかったりすることがあります。</p></details><details><summary>Androidでも使えますか？</summary><p>準備中です。</p></details></div></section>
+<section class="last"><div class="w"><h2>明日の朝から、<br>開かない。</h2><a class="btn" href="https://apps.apple.com/jp/app/kefugoto/id6761829463">App Storeで入手（無料）</a></div></section>
 </main>
+<script>
+const H=document.querySelector('.hold'),T=[...document.querySelectorAll('.step')],O=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)H.dataset.n=T.indexOf(x.target)}),{rootMargin:'-50% 0px -50% 0px'});T.forEach(x=>O.observe(x))
+</script>
 
 <footer><div class="w"><nav><a href="gomi-calendar">ゴミの日カレンダーを作る</a><a href="kasa">傘は降水確率何%から？</a><a href="koushin">免許・車検の更新はいつから？</a><a href="mochimono">曜日ごとの持ち物表を作る</a><a href="mezamashi">雨の日は早めに鳴る目覚まし</a><a href="mimamori">離れて暮らす親の見守り</a><a href="price">料金と無料の範囲</a><a href="terms">利用規約</a><a href="privacy">プライバシーポリシー</a><a href="tokushoho">特定商取引法に基づく表記</a><a href="delete-account">アカウントの削除</a><a href="contact">お問い合わせ</a><a href="press/">広報用の素材</a></nav><p style="margin-top:14px;color:var(--sub)">© KEFUGOTO</p></div></footer>
 </body>
