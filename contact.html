@@ -112,6 +112,7 @@ footer a { color: var(--orange); text-decoration: none; }
 }
 footer a{display:inline-block;padding:13px 0;line-height:18px}
 </style>
+<script src="/assets/ga.js" data-id="G-EF3J8TD0GK"></script>
 </head>
 <body>
 
@@ -159,7 +160,7 @@ footer a{display:inline-block;padding:13px 0;line-height:18px}
         if (!v.kind) return say('種類を選んでください'); if (!f.email.validity.valid) return say('メールアドレスを確かめてください'); if (v.body.trim().length < 5) return say('内容を5文字以上で書いてください');
         b.disabled = true; b.textContent = '送信中'; let x = {};
         try { const r = await fetch('https://lhmoiwgdkguclrlhdqyb.supabase.co/functions/v1/contact', { method: 'POST', headers: { 'content-type': 'application/json', apikey: KEY, authorization: 'Bearer ' + KEY }, body: JSON.stringify({ ...v, ms: Date.now() - t0 }) }); x = await r.json(); } catch {}
-        if (x.ok) { location.href = '/thanks'; return; }
+        if (x.ok) { try { sessionStorage.setItem('sent', '1'); } catch {} location.href = '/thanks'; return; }
         b.disabled = false; b.textContent = '送信する'; say(x.error === 'many' ? '送信が続いています。1時間ほどあけて、もう一度送ってください' : '送れませんでした。電波を確かめて、もう一度押してください'); }); })();
     </script>
 
