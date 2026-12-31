@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KEFUGOTO — 毎朝、今日が決まる。決断を肩代わりするAI</title>
+<meta name="description" content="服・ごはん・持ち物・出発時刻まで、毎日の小さな決断をAIが肩代わり。登録不要・無料で使えます。iOSアプリ。">
+<meta property="og:title" content="KEFUGOTO — 毎朝、今日が決まる。">
+<meta property="og:description" content="決断を肩代わりするAIアシスタント。服・ごはん・予定・お金まで、毎朝あなたの代わりに決める。">
+<meta property="og:image" content="https://marugrill.github.io/lp/assets/logo.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --orange:#F47E38; --green:#9CBF3D; --yellow:#FAC132; --blue:#40A1CC; --pink:#E26A74;
+  --ink:#1A1A1A; --sub:#888888; --hint:#BBBBBB;
+  --line:#EEEEEE; --bg:#FAFAFA; --white:#fff;
+}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:'Noto Sans JP',sans-serif;color:var(--ink);background:var(--white);line-height:1.7;overflow-x:hidden}
+a{color:inherit}
+.wrap{max-width:720px;margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+.eyebrow{font-size:11px;font-weight:700;letter-spacing:.22em;color:var(--orange);text-transform:uppercase;margin-bottom:12px}
+h2{font-size:clamp(24px,6vw,32px);font-weight:700;line-height:1.45;letter-spacing:-.01em}
+.lead{font-size:15px;color:var(--sub);margin-top:14px;line-height:1.9}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.82);backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+.brand{font-family:'Bebas Neue',sans-serif;font-size:24px;letter-spacing:.04em;color:var(--ink)}
+.brand b{color:var(--orange)}
+.nav a.store{font-size:13px;font-weight:700;color:var(--orange);text-decoration:none}
+
+/* hero */
+.hero{padding:96px 0 80px;text-align:center}
+.hero .logo{font-family:'Bebas Neue',sans-serif;font-size:clamp(48px,14vw,92px);line-height:1;letter-spacing:.02em}
+.hero .logo .sun{color:var(--orange)}
+.hero h1{font-size:clamp(22px,5.4vw,30px);font-weight:700;line-height:1.5;margin-top:22px;letter-spacing:-.01em}
+.hero h1 .hl{color:var(--orange)}
+.hero p.sub{font-size:15px;color:var(--sub);margin-top:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:24px}
+.chip{font-size:13px;color:var(--ink);background:var(--bg);border:1px solid var(--line);padding:7px 15px;border-radius:999px}
+.store-btn{display:inline-flex;align-items:center;gap:9px;margin-top:36px;background:var(--ink);color:#fff;font-size:15px;font-weight:700;padding:15px 30px;border-radius:999px;text-decoration:none;transition:transform .15s ease,opacity .15s ease}
+.store-btn:hover{transform:translateY(-1px);opacity:.92}
+.store-btn svg{width:18px;height:18px}
+.hero .free-note{margin-top:14px;font-size:12px;color:var(--hint)}
+
+/* generic cards */
+.grid{display:grid;gap:12px;margin-top:40px}
+.g4{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.card{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:22px 18px}
+.card .ic{width:26px;height:26px;color:var(--orange);margin-bottom:12px}
+.card h4{font-size:14px;font-weight:700}
+.card p{font-size:12.5px;color:var(--sub);margin-top:5px;line-height:1.6}
+.tinted{background:var(--bg)}
+
+/* steps */
+.steps{margin-top:40px;position:relative}
+.steps::before{content:'';position:absolute;left:17px;top:18px;bottom:18px;width:2px;background:var(--line)}
+.step{display:flex;gap:16px;padding:13px 0;position:relative}
+.step .n{width:36px;height:36px;border-radius:50%;background:var(--orange);color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.step h4{font-size:14px;font-weight:700}
+.step p{font-size:13px;color:var(--sub);margin-top:3px}
+
+/* premium */
+.premium{background:var(--bg)}
+.plan{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:28px 24px;margin-top:40px}
+.plan .ttl{font-size:13px;font-weight:700;letter-spacing:.04em;color:var(--orange)}
+.plan .price{display:flex;align-items:baseline;gap:10px;margin-top:10px;flex-wrap:wrap}
+.plan .yen{font-size:38px;font-weight:700;letter-spacing:-.02em}
+.plan .per{font-size:14px;color:var(--sub)}
+.plan .year{font-size:13px;color:var(--sub);margin-top:4px}
+.plan .badge{display:inline-block;font-size:11px;font-weight:700;color:var(--orange);background:#FFF3EA;padding:3px 11px;border-radius:999px;margin-top:12px}
+.feat{margin-top:22px;border-top:1px solid var(--line);padding-top:20px;display:grid;gap:14px}
+.feat li{list-style:none;display:flex;gap:12px;align-items:flex-start}
+.feat .dot{width:18px;height:18px;flex-shrink:0;margin-top:2px;color:var(--orange)}
+.feat b{font-size:14px;font-weight:700;display:block}
+.feat span{font-size:12.5px;color:var(--sub)}
+
+/* privacy */
+.privacy{background:var(--ink);color:#fff}
+.privacy h2{color:#fff}
+.privacy .eyebrow{color:var(--orange)}
+.privacy .lead{color:rgba(255,255,255,.5)}
+.privacy .grid{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.pcard{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:18px}
+.pbadge{display:inline-block;font-size:10px;font-weight:700;padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.pbadge.ok{background:rgba(155,191,61,.18);color:var(--green)}
+.pbadge.no{background:rgba(226,106,116,.18);color:var(--pink)}
+.pcard h4{font-size:13px;font-weight:700}
+.pcard p{font-size:12px;color:rgba(255,255,255,.46);margin-top:5px;line-height:1.6}
+
+/* final cta */
+.final{text-align:center}
+.final h2{margin-bottom:12px}
+
+/* footer */
+footer{background:var(--ink);color:rgba(255,255,255,.4);text-align:center;padding:40px 24px;font-size:12px}
+footer .links a{color:rgba(255,255,255,.55);text-decoration:none;margin:0 9px;line-height:2.4;white-space:nowrap}
+footer .links a:hover{color:#fff}
+footer .cp{margin-top:10px;color:rgba(255,255,255,.3)}
+@media(max-width:480px){section{padding:64px 0}.wrap{padding:0 20px}}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <span class="brand">KEFUGOT<b>O</b></span>
+    <a class="store" href="https://apps.apple.com/jp/app/kefugoto/id6761829463">App Store →</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="logo">KEFUGOT<span class="sun">O</span></div>
+    <h1>朝、開けば<span class="hl">今日が決まる。</span></h1>
+    <p class="sub">服・ごはん・持ち物・出発時刻まで、毎日の小さな決断をAIが肩代わり。</p>
+    <div class="chips">
+      <span class="chip">今日何着る？</span>
+      <span class="chip">今日何食べる？</span>
+      <span class="chip">何時に出る？</span>
+      <span class="chip">今月使いすぎ？</span>
+    </div>
+    <a class="store-btn" href="https://apps.apple.com/jp/app/kefugoto/id6761829463">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+      App Store でダウンロード
+    </a>
+    <div class="free-note">登録不要、ひらいてすぐ使えます。プレミアムは月額¥980から。</div>
+  </div>
+</header>
+
+<section class="tinted">
+  <div class="wrap">
+    <div class="eyebrow">Free</div>
+    <h2>無料でできること</h2>
+    <p class="lead">アカウント登録なしで、ひらいてすぐ。毎朝の基本が揃います。</p>
+    <div class="grid g4">
+      <div class="card">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <h4>今日の天気</h4>
+        <p>地域名・気温・降水確率をひと目で。</p>
+      </div>
+      <div class="card">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+        <h4>カレンダー予定</h4>
+        <p>今日の予定をまとめて確認。</p>
+      </div>
+      <div class="card">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></svg>
+        <h4>ゴミの日</h4>
+        <p>地域に合わせて通知でお知らせ。</p>
+      </div>
+      <div class="card">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8z"/><path d="M19 14l.9 2.1L22 17l-2.1.9L19 20l-.9-2.1L16 17l2.1-.9z"/></svg>
+        <h4>AIの一言</h4>
+        <p>天気×予定で今日のヒントを。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Personalize</div>
+    <h2>使うほど、あなた好みに</h2>
+    <p class="lead">設定した好みと、記録した服・ごはんをAIが覚えて提案。実物写真つきで呼び出せます。</p>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><div><h4>好みを設定</h4><p>食事の好み・服の傾向・予算などを登録（あとから変更可）。</p></div></div>
+      <div class="step"><div class="n">2</div><div><h4>提案を受け取る</h4><p>毎朝、天気・予定・好みからAIが今日のプランを生成。</p></div></div>
+      <div class="step"><div class="n">3</div><div><h4>記録して呼び出す</h4><p>撮った服・ごはんをAIが覚え、実物写真つきで提案。</p></div></div>
+      <div class="step"><div class="n">4</div><div><h4>被らないローテーション</h4><p>最近出した服は避けて、今日は別の一着を。</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="premium">
+  <div class="wrap">
+    <div class="eyebrow">Premium</div>
+    <h2>全機能を、ひとつのプランで</h2>
+    <p class="lead">プレミアムひとつで、すべての機能が使えます。</p>
+    <div class="plan">
+      <div class="ttl">KEFUGOTO プレミアム</div>
+      <div class="price"><span class="yen">¥980</span><span class="per">／月</span></div>
+      <div class="year">年額 ¥7,800（月あたり約¥650・7日間無料トライアル付き）・いつでも解約OK</div>
+      <div class="badge">年額なら約34%お得</div>
+      <ul class="feat">
+        <li><svg class="dot" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><div><b>AIのコーデ・献立提案</b><span>天気と予定に合わせて。記録した服・ごはんは実物写真で呼び出し。</span></div></li>
+        <li><svg class="dot" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><div><b>家計管理</b><span>レシートをAIが読み取り。残り予算・サブスクも管理。</span></div></li>
+        <li><svg class="dot" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><div><b>健康管理</b><span>歩数・睡眠・体重をAppleヘルスケアから自動取得。</span></div></li>
+        <li><svg class="dot" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><div><b>ニュース＆雑学</b><span>今日のニュースをパーソナライズ。見出しから記事へ。</span></div></li>
+        <li><svg class="dot" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><div><b>話し方を選べる</b><span>ともだち・ていねい・関西弁・執事 ほか8種類から。</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="privacy">
+  <div class="wrap">
+    <div class="eyebrow">Privacy</div>
+    <h2>センシティブな情報は、外に出さない</h2>
+    <p class="lead">AIに渡す情報は、すべて設計でコントロールしています。</p>
+    <div class="grid">
+      <div class="pcard"><span class="pbadge ok">送信OK</span><h4>天気・位置情報</h4><p>「晴れ・25度」レベルのみ。具体的な住所は送りません。</p></div>
+      <div class="pcard"><span class="pbadge ok">確認あり</span><h4>食事・服の写真</h4><p>AIに送る前に必ず確認。サムネは安全に保管され、いつでも見返せます。</p></div>
+      <div class="pcard"><span class="pbadge no">送信しない</span><h4>生理周期データ</h4><p>デバイスの中だけで処理。外部には一切送りません。</p></div>
+      <div class="pcard"><span class="pbadge no">送信しない</span><h4>名前・メールアドレス</h4><p>個人を特定できる情報はAIプロンプトから完全除外。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>まず、無料で試してみて。</h2>
+    <p class="lead">ダウンロードは無料。プレミアムはあとから、いつでも。</p>
+    <a class="store-btn" href="https://apps.apple.com/jp/app/kefugoto/id6761829463" style="margin-top:28px">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+      App Store でダウンロード
+    </a>
+  </div>
+</section>
+
+<footer>
+  <div class="links">
+    <a href="https://marugrill.github.io/lp/terms.html">利用規約</a>
+    <a href="https://marugrill.github.io/lp/privacy.html">プライバシーポリシー</a>
+    <a href="https://marugrill.github.io/lp/tokushoho.html">特定商取引法に基づく表記</a>
+    <a href="https://marugrill.github.io/lp/delete-account.html">アカウント削除</a>
+    <a href="https://marugrill.github.io/lp/contact.html">お問い合わせ</a>
+  </div>
+  <div class="cp">© 2026 KEFUGOTO. All rights reserved.</div>
+</footer>
+
+</body>
+</html>

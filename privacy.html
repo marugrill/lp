@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>プライバシーポリシー — KEFUGOTO</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --orange: #F47E38;
+  --dark: #1A1A1A;
+  --gray: #888;
+  --bg: #F5F5F5;
+  --white: #fff;
+  --border: #EEEEEE;
+}
+body {
+  font-family: 'Noto Sans JP', sans-serif;
+  color: var(--dark);
+  background: var(--bg);
+  line-height: 1.8;
+  font-size: 15px;
+  font-weight: 400;
+}
+header {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+header a {
+  font-size: 13px;
+  color: var(--orange);
+  text-decoration: none;
+}
+header .logo {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+.content {
+  max-width: 680px;
+  margin: 40px auto 80px;
+  padding: 0 24px;
+}
+.card {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 40px;
+  border: 1px solid var(--border);
+}
+h1 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.updated {
+  font-size: 12px;
+  color: var(--gray);
+  margin-bottom: 32px;
+}
+h2 {
+  font-size: 15px;
+  font-weight: 700;
+  margin: 32px 0 10px;
+  padding-left: 12px;
+  border-left: 3px solid var(--orange);
+}
+p { margin-bottom: 12px; color: #333; }
+ul { padding-left: 20px; margin-bottom: 12px; }
+ul li { margin-bottom: 6px; color: #333; }
+.highlight {
+  background: #FFF3EB;
+  border: 1px solid #FAD4B8;
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin: 16px 0;
+  font-size: 14px;
+  color: var(--dark);
+}
+.highlight strong { color: var(--orange); }
+footer {
+  text-align: center;
+  padding: 32px 24px;
+  font-size: 12px;
+  color: var(--gray);
+}
+@media (max-width: 480px) {
+  .card { padding: 24px 20px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <a href="/">← トップへ戻る</a>
+  <span style="color:#ccc">|</span>
+  <span class="logo">KEFUGOTO</span>
+</header>
+
+<div class="content">
+  <div class="card">
+    <h1>プライバシーポリシー</h1>
+    <div class="updated">最終更新日：2026年12月31日</div>
+
+    <p>KEFUGOTO（以下「本アプリ」）における個人情報の取り扱いについて、以下のとおり定めます。</p>
+
+    <div class="highlight">
+      <strong>重要：</strong> 生理周期データ、プロフィールの氏名、メールアドレスは、AIに送信しません。写真の読み取りを使う時は、選んだ写真をそのままAIに送信します。レシートの写真には店名と金額が、服の写真には顔が写っている場合があります。写したくない物は、送る前に外してください。
+    </div>
+
+    <h2>第1条（事業者情報）</h2>
+    <p>事業者名：KEFUGOTO運営事務局<br>お問い合わせ：アプリ内のお問い合わせ機能からご連絡ください</p>
+
+    <h2>第2条（収集する情報）</h2>
+    <p>本アプリはアカウント登録なし（匿名認証）でご利用いただけます。利用状況に応じて、以下の情報を収集します。</p>
+    <ul>
+      <li>メールアドレス（任意のアカウント連携時のみ・認証にのみ使用）</li>
+      <li>お名前・生年月日・性別（提案パーソナライズ用）</li>
+      <li>位置情報（天気取得のみ・「晴れ・25度」レベル）</li>
+      <li>カレンダー予定（タイトルのみ・時刻・場所は除外）</li>
+      <li>食事・服装の写真（AI解析用・送信前に都度確認）</li>
+      <li>支出情報（金額・カテゴリ。レシートは、撮影した写真をAIで読み取って記録します）</li>
+      <li>健康データ（歩数・睡眠時間・体重 — Apple HealthKit連携または手動入力）</li>
+    </ul>
+
+    <h2>第3条（収集しない情報・AIに送信しない情報）</h2>
+    <p>以下の情報は収集せず、AIにも一切送信しません。</p>
+    <ul>
+      <li>生理周期・健康に関する詳細データ（ローカル処理のみ）</li>
+      <li>氏名・メールアドレス（プロンプトから完全除外）</li>
+    </ul>
+
+    <h2>第4条（情報の利用目的）</h2>
+    <p>収集した情報は以下の目的にのみ使用します。</p>
+    <ul>
+      <li>AIによるパーソナライズされた提案の生成</li>
+      <li>プッシュ通知の送信</li>
+      <li>サービスの改善・品質向上</li>
+    </ul>
+
+    <h2>第5条（第三者提供・国外移転）</h2>
+    <p>以下のサービスに情報を送信する場合があります。</p>
+    <ul>
+      <li><strong>Anthropic（Claude API・米国）：</strong>AI提案生成・写真解析のため</li>
+      <li><strong>OpenWeatherMap（米国）：</strong>天気情報取得のため</li>
+      <li><strong>Supabase（AWS東京リージョン）：</strong>データ保存・認証のため</li>
+      <li><strong>RevenueCat（米国）：</strong>サブスクリプション管理のため</li>
+      <li><strong>Apple（米国）：</strong>Sign In with Apple・HealthKitデータ連携のため</li>
+      <li><strong>Google（米国）：</strong>Googleアカウントによるログインのため</li>
+      <li><strong>Resend（米国）：</strong>メール送信のため</li>
+    </ul>
+    <p>上記サービスは米国を含む外国のサーバーを使用しています。いずれも必要最小限の情報のみを送信します。ご本人の同意がある場合または法令に基づく場合を除き、上記以外の第三者への提供は行いません。</p>
+
+    <h2>第6条（端末内のデータ保存技術）</h2>
+    <p>本アプリはAsyncStorage（端末内のローカルストレージ）を使用して、設定値・キャッシュデータ・AI提案の一時保存を行います。これらのデータは端末内にのみ保存され、ログアウトまたはアプリ削除時に消去されます。</p>
+
+    <h2>第7条（データの保存期間・削除・開示）</h2>
+    <ul>
+      <li>データはSupabase（AWS東京リージョン）に保存されます</li>
+      <li>アカウントが有効な間、データを保存します</li>
+      <li>退会申請により、法令に基づき保持が必要な記録を除く全データを速やかに削除します（<a href="delete-account.html" style="color:var(--orange)">アカウント削除のご案内</a>）</li>
+      <li>ご自身の個人情報の開示・訂正・削除・利用停止を希望される場合は、アプリ内の「お問い合わせ」からご請求ください。合理的な範囲で対応します</li>
+    </ul>
+
+    <h2>第8条（安全管理）</h2>
+    <p>当社は個人情報への不正アクセス・漏洩・紛失等を防ぐため適切な安全管理措置を講じます。万一情報漏洩等が発生した場合は、速やかに対応し、必要に応じてユーザーに通知します。</p>
+
+    <h2>第9条（ポリシーの変更）</h2>
+    <p>本ポリシーは必要に応じて変更することがあります。重要な変更の場合はアプリ内で通知します。変更後も本アプリを継続利用した場合、変更に同意したものとみなします。</p>
+
+    <h2>第10条（お問い合わせ）</h2>
+    <p>個人情報の取り扱いに関するお問い合わせは、アプリ内のお問い合わせ機能からご連絡ください。</p>
+
+  </div>
+</div>
+
+<footer>
+  <a href="https://marugrill.github.io/lp/" style="color:var(--orange);text-decoration:none">KEFUGOTO</a>
+  &nbsp;|&nbsp;
+  <a href="terms.html" style="color:var(--gray);text-decoration:none">利用規約</a>
+  &nbsp;|&nbsp;
+  <a href="privacy.html" style="color:var(--gray);text-decoration:none">プライバシーポリシー</a>
+  &nbsp;|&nbsp;
+  <a href="tokushoho.html" style="color:var(--gray);text-decoration:none">特定商取引法に基づく表記</a>
+  &nbsp;|&nbsp;
+  <a href="delete-account.html" style="color:var(--gray);text-decoration:none">アカウント削除</a>
+  &nbsp;|&nbsp;
+  <a href="https://marugrill.github.io/lp/contact.html" style="color:var(--gray);text-decoration:none">お問い合わせ</a>
+  <br>
+  © 2026 KEFUGOTO. All rights reserved.
+</footer>
+
+</body>
+</html>
